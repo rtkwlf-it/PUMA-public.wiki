@@ -1,6 +1,6 @@
 ## Running PUMAmain as a Jamf Policy
 
-1) Create a policy with a script payload of PUMAmain.sh
+1) Create a policy with a script payload of [PUMAmain.sh](https://github.com/rtkwlf-it/PUMA-public/blob/main/P.U.M.A.%20Resources/PumaMain.sh)
 
 2) Set the trigger to Custom event label or your choosing
 
