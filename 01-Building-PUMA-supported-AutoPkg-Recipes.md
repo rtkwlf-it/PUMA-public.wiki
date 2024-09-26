@@ -10,7 +10,7 @@ AutoPkg recipes do not directly interact with the PUMAmain.sh script.
 Instead they generate an app specific script, using the script `PlistUpdater.sh` as a template.
 
 For this script to work as a template in multiple recipes, make sure it is in a folder that can be accessed via your AutoPkg configuration.<br/>
-For organization we store it in our JamfUploader policy templates folder.
+> For organization we store it in our JamfUploader policy templates folder.
 
 ## Required Recipes Keys for Plist Updater
 The example recipe in this repo, is an example that uploads the newest version of Slack and the PlistUpdater script used by PUMA.
@@ -19,7 +19,7 @@ The example recipe in this repo, is an example that uploads the newest version o
 > This recipe and supporting files are not tested or designed to run with AutoPkg, when cloning this repo.<br/>
 > In the Future there will be a test repo that can be cloned / forked to test with PlistUpdater and PUMA.
 
-### Recipe Input Veriables
+### Recipe Input Variables
 
 These are usually app specific variables, or direct input paths to templates / files
 <br/>
