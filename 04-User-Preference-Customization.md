@@ -19,6 +19,6 @@ Currently Available Preferences:
    > This will use Notification Center for all smaller windows of PUMA.<br />
    > This will not disable the larger windows.
 
-> ![WARNING]
-> You will need to deploy a configuration profile for Swift Dialog
+> [!WARNING]
+> You will need to deploy a configuration profile for Swift Dialog to use Notification Center.<br />
 > More information here: [Swift Dialog Wiki](https://github.com/swiftDialog/swiftDialog/wiki/Notifications#approving-and-setting-notification-type-via-mdm)
