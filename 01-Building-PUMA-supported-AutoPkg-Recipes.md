@@ -1,5 +1,5 @@
 ### What Will/Won't be covered
-This is not a guide on how to get from an app download to package, and automatically uploaded it to Jamf Pro.<br/>
+This is not a guide on how to get from an app download to package, and automatically upload it to Jamf Pro.<br/>
 This page will offer an example of what is required to make a recipe interact with PUMA / PlistUpdater.
 
 ---
