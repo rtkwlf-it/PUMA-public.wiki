@@ -2,7 +2,7 @@
 > PUMAmain.sh will perform a precheck if the computer has managed preferences before running.<br />
 > If the preference is missing it will exit quietly without notifying the user.
 
-PUMA is built to run from Jamf Pro and has a JSON Manifest that can be used to make deploying the settings easier for admins. [Link to the JSON]()
+PUMA is built to run from Jamf Pro and has a JSON Manifest that can be used to make deploying the settings easier for admins. [Link to the JSON](https://github.com/rtkwlf-it/PUMA-public/blob/main/P.U.M.A.%20Resources/Preferences/pumaManagedPreferences.json)
 
 ---
 <br />
@@ -16,7 +16,7 @@ PUMA is built to run from Jamf Pro and has a JSON Manifest that can be used to m
 | `DEBUG` | Boolean | Enable additional debug output to log file |
 | `storeAndCheck` | Boolean | Enable this to maintain enforcement timestamp for the first out of date version the user sees. Even if multiple versions release before enforcement.
 | `silentMode` | Boolean | Enable this to update applications that are not open when PUMA runs.
-| `plistPath` | String | Path to a Plist where PUMA will check for the updates list. *Path where [Plistupdater.sh]() is placing the updates.*
+| `plistPath` | String | Path to a Plist where PUMA will check for the updates list. *Path where [Plistupdater.sh](https://github.com/rtkwlf-it/PUMA-public/blob/main/P.U.M.A.%20Resources/AutoPkg-Test-Resources/Jamf%20Patch%20Templates/PlistUpdater.sh) is placing the updates.*
 | `supportAppPrefsFileLocation` | String | Path where PUMA can send commands to show notifications to Support App. More information on [Support App](https://github.com/root3nl/SupportApp?tab=readme-ov-file#how-to-populate-support-app-extensions) by Root3.
 | `brandIcon` | String | Path to a png that will be used for branding PUMA to users. Setting to `SelfService` will use self service branding.
 | `brandHeader` | String | Path to a png that will be used for branding PUMA window headers. Setting to 'SelfService' will use self service branding.
@@ -46,7 +46,7 @@ PUMA is built to run from Jamf Pro and has a JSON Manifest that can be used to m
 
 5) Set the Preferences Domain to `com.it.endpoint.puma`
 
-6) Add the custom JSON Schema found [here]()
+6) Add the custom JSON Schema found [here](https://github.com/rtkwlf-it/PUMA-public/blob/main/P.U.M.A.%20Resources/Preferences/pumaManagedPreferences.json)
 
 7) Configure the schema as desired
 
