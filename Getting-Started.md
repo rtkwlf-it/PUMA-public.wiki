@@ -11,10 +11,10 @@ These projects all have great information on how to get started, and will not be
 
 ---
 
-1) [Build PUMA supported AutoPkg Recipes](https://github.com/rtkwlf-it/PUMA-public/wiki/Building-PUMA-supported-AutoPkg-Recipes)
+1) [Build PUMA supported AutoPkg Recipes](https://github.com/rtkwlf-it/PUMA-public/wiki/01-Building-PUMA-supported-AutoPkg-Recipes)
 
-2) [Deploy Managed Preferences](https://github.com/rtkwlf-it/PUMA-public/wiki/Deploying-Managed-Preferences-for-PUMA)
+2) [Deploy Managed Preferences](https://github.com/rtkwlf-it/PUMA-public/wiki/02-Deploying-Managed-Preferences-for-PUMA)
 
-3) `Optional` User Preferences Customization
+3) [Setup Policies for PUMAmain.sh](https://github.com/rtkwlf-it/PUMA-public/wiki/03-Running-PUMAmain.sh)
 
-4) [Setup Policies for PUMAmain.sh](https://github.com/rtkwlf-it/PUMA-public/wiki/Running-PUMAmain.sh)
+4) `Optional` User Preferences Customization
