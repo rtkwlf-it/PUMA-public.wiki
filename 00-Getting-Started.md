@@ -19,4 +19,4 @@ These projects all have great information on how to get started, and will not be
 
 3) [Setup Policies for PUMAmain.sh](https://github.com/rtkwlf-it/PUMA-public/wiki/03-Running-PUMAmain.sh)
 
-4) `Optional` User Preferences Customization
+4) `Optional` [User Preferences Customization](https://github.com/rtkwlf-it/PUMA-public/wiki/04-User-Preference-Customization)
