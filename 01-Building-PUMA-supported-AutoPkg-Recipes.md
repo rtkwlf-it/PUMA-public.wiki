@@ -1,4 +1,4 @@
-### What Will/Won't be covered
+### What Will / Won't be covered
 This is not a guide on how to get from an app download to package, and automatically upload it to Jamf Pro.<br/>
 This page will offer an example of what is required to make a recipe interact with PUMA / PlistUpdater.
 
@@ -41,7 +41,7 @@ These are usually app specific variables, or direct input paths to templates / f
 | `SELF_SERVICE_DISPLAY_NAME` | Name that the end user will see in self service |
 | `POLICY_EVENT_TRIGGER` | Custom event trigger that can be called to run this policy.<br />Used in Plist Updater<br />Used in PUMA to install the update for the user. |
 | `SELF_SERVICE_ICON` | File to use for the self service icon.<br />Recommend to store this in the directory for each apps recipes<br />PNG format recommended  |
-| `POLICY_TEMPLATE` | This is the `xml` file used to generate the self service and source "*All in one Policy*"<br />We currently use this [template]() |
+| `POLICY_TEMPLATE` | This is the `xml` file used to generate the self service and source "*All in one Policy*"<br />We currently use this [template](https://github.com/rtkwlf-it/PUMA-public/blob/main/P.U.M.A.%20Resources/AutoPkg-Test-Resources/Jamf%20Patch%20Templates/JamfPolicyTemplate-no-dock-item-with-trigger.xml) |
 | `UPDATE_PREDICATE` | Stops recipe if the package already exists in Jamf Pro.<br />Requires the processor `com.github.grahampugh.jamf-upload.processors/JamfPackageUploader`<br />and processor argument `replace_pkg` set to `false` |
 |  |  |
 | **Plist Updater** | The following variables are used to fill out the PlistUpdater.sh script template. |
@@ -49,7 +49,7 @@ These are usually app specific variables, or direct input paths to templates / f
 | `PLIST_POLICY_NAME` | Jamf Pro policy name for the app specific plist updater policy |
 | `PLIST_POLICY_CATEGORY` | Jamf Pro category for the Jamf Pro policy|
 | `PLIST_GROUP_NAME` | Static or Smart Group to scope the app specific plist updater policy |
-| `PLIST_POLICY_TEMPLATE` | This is the `xml` file used to generate the app specific plist updater policy<br />[current template]() |
+| `PLIST_POLICY_TEMPLATE` | This is the `xml` file used to generate the app specific plist updater policy<br />[current template](https://github.com/rtkwlf-it/PUMA-public/blob/main/P.U.M.A.%20Resources/AutoPkg-Test-Resources/Jamf%20Patch%20Templates/JamfPolicyTemplate-no-dock-item-script-only-plistpatcher.xml) |
 | `NAMEFORUPDATER` | Name of the main application process if it is different from the user friendly app name.<br />Ex. Mozilla Firefox vs the process `firefox` |
 | `APPPATH ` | Path where PUMA can check for installation and check for the info plist to compare versions |
 | `SILENT_MODE` | Lets PUMA know if this app supports updating while it is closed |
@@ -80,7 +80,7 @@ That way the timestamp plistupdater uses aligns to when the pkg was uploaded to 
 > ```
 
 More information about this specific processor
-External link to [DatetimeOutputter by haircut](https://macblog.org/autopkg-datetime/)
+External link to [DatetimeOutputter AutoPkg Processor by haircut](https://macblog.org/autopkg-datetime/)
 
 </details>
 
@@ -88,7 +88,7 @@ External link to [DatetimeOutputter by haircut](https://macblog.org/autopkg-date
 
 ## How PlistUpdater.sh is used
 
-This template script can be found [here.]()
+This template script can be found [here.](https://github.com/rtkwlf-it/PUMA-public/blob/main/P.U.M.A.%20Resources/AutoPkg-Test-Resources/Jamf%20Patch%20Templates/PlistUpdater.sh)
 
 In short this script creates or updates the plist PUMA is scanning for what updates are available.
 
